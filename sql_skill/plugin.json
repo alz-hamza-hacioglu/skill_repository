@@ -1,0 +1,29 @@
+{
+  "name": "sql-analysis-assistant",
+  "version": "1.0.0",
+  "description": "A plugin for generating, analyzing, and optimizing SQL queries across multiple database systems.",
+  "author": "Allianz Lingua",
+  "entry_point": "main.py",
+  "permissions": [
+    "read_text",
+    "generate_text",
+    "execute_sql",
+    "analyze_schema"
+  ],
+  "config": {
+    "default_database": "postgresql",
+    "supported_databases": ["postgresql", "mysql", "sqlserver", "oracle", "sqlite"],
+    "max_query_length": 4096,
+    "performance_optimization": true,
+    "explain_queries": true,
+    "safety_mode": "read_only"
+  },
+  "triggers": [
+    "sql query",
+    "database analysis",
+    "optimize query",
+    "write sql",
+    "analyze data",
+    "database schema"
+  ]
+}
